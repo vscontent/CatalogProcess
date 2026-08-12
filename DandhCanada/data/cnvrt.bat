@@ -1,0 +1,1 @@
+sed -e "s/|/	/g" dandhca.txt > rslt.txt

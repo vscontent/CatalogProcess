@@ -1,0 +1,1 @@
+sqlldr USERID=vscatalog/vscatalog@vscatlog CONTROL=K:\catalog\ASIpartners\ctl\Cats_ASIpartners.ctl LOG=K:\catalog\ASIpartners\log\Cats_ASIpartners.log readsize=10000000 skip=1 silent=feedback direct = TRUE

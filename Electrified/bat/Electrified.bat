@@ -1,0 +1,1 @@
+sqlldr USERID=vscatalog/vscatalog@vscatlog CONTROL=K:\catalog\Electrified\ctl\Electrified.ctl LOG=K:\catalog\Electrified\log\Electrified.log  ERRORS=99999 readsize=10000000 silent=feedback skip=1 direct=TRUE

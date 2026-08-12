@@ -1,0 +1,1 @@
+sqlldr USERID=vscatalog/vscatalog@vscatlog CONTROL=k:\catalog\techdatacanada\ctls\load_td_disc_parts.ctl LOG=k:\catalog\techdatacanada\log\load_td_disc_parts.log skip=1 readsize=1000000 silent=feedback direct = TRUE

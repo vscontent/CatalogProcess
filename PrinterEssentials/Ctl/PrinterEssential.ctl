@@ -1,0 +1,50 @@
+LOAD DATA
+INFILE 'K:\catalog\PrinterEssentials\Data\imagestar.csv'				
+APPEND
+INTO TABLE distpart_staging
+FIELDS TERMINATED BY "," optionally enclosed by '"'  trailing nullcols
+(
+Distributorid constant 93
+,FILLER1
+,MANUFACTURERPART
+,MANUFACTURERNAME
+,DISTRIBUTORSKU
+,FILLER2
+,PARTTITLE
+,SUBCATEGORYNAME
+,CATEGORYNAME
+,UPC
+,FILLER3
+,FILLER4
+,FILLER5
+,UOM
+,FILLER6
+,PARTDESCRIPTION1
+,IMAGEURL
+,FILLER7
+,COST
+,MSRP  "REPLACE(REPLACE(:MSRP,CHR(44),''),CHR(34),'')"
+,PARTLENGTH
+,Length_CM FILLER
+,PARTWIDTH
+,Width_CM FILLER
+,PARTHEIGHT
+,Height_CM FILLER
+,PARTWEIGHT
+,Weight_Kilos FILLER
+,QUANTITY1
+,QUANTITY2
+,QUANTITY3
+,QUANTITY4
+,active constant 'Y'
+)
+  
+     
+
+     
+
+
+  
+ 
+
+ 

@@ -1,0 +1,1 @@
+awk -F'\t' 'NR==FNR{A[$1]; next} $1 in A' Arrow.txt VSMASTER.TXT >Arrow_new.txt

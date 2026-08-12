@@ -1,0 +1,1 @@
+sqlldr USERID=vscatalog/vscatalog@vscatlog CONTROL=k:\catalog\immix\ctl\immix.ctl LOG=k:\catalog\immix\log\immix.log readsize=1000000 silent=feedback direct = TRUE

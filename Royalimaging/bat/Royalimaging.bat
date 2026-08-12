@@ -1,0 +1,1 @@
+sqlldr USERID=vscatalog/vscatalog@vscatlog CONTROL=K:\catalog\Royalimaging\ctl\Royalimaging.ctl LOG=K:\catalog\Royalimaging\log\Royalimaging.log  ERRORS=99999 readsize=10000000 silent=feedback skip=1 direct=TRUE

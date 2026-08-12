@@ -1,0 +1,39 @@
+LOAD DATA
+INFILE 'K:\catalog\Azerty\Data\azrty2.txt'
+truncate
+INTO TABLE az_part_new2
+FIELDS TERMINATED BY "\t"  trailing nullcols
+(
+AZERTYSKU,
+VENDORNAME,
+MFRALIAS,
+MANUFACTURERPART,
+DESCRIPTION,
+LONGDESCRIPTION,
+LEVEL1QTY,
+UOM,
+ENTEREDON,
+lastupdatedON,
+LEVEL1PRICE,
+A1,
+A2,
+A3,
+QTYTOT,
+WEIGHT,
+MINORDQTY,
+RETAILPRICE,
+UNSPSC,
+CATEGORY ,
+SUBCATEGORY  ,
+SUBCATEGORY2              
+)   
+  
+     
+
+     
+
+
+  
+ 
+
+ 

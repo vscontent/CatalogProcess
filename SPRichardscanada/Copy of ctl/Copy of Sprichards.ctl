@@ -1,0 +1,24 @@
+LOAD DATA
+INFILE 'K:\catalog\SPRichards\data\sprichards_s.txt'
+truncate
+INTO TABLE SPRICHARDS_part
+FIELDS TERMINATED BY '\t'	trailing nullcols
+(
+STCKNO
+,STRPNO
+,PDESC
+,PSTAT
+,NITEM
+,SUOM
+,PWEIGHT
+,PHEIGHT
+,PLENGTH
+,PWIDTH
+,PRCLCD
+,PCOUNTRY
+,RTA
+,RECYCLE
+,CATLIST
+)
+
+

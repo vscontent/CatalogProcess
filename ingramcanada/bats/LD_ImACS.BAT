@@ -1,0 +1,1 @@
+sqlldr userid=vscatalog/vscatalog@vscatlog_33 control=K:\catalog\ingramcanada\ctls\im_ACS.ctl log=K:\catalog\ingramcanada\log\IM_ACS.LOG  silent=feedback readsize=1000000  bindsize=1000000 ERRORS=50000000 direct = TRUE

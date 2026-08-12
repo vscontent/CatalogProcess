@@ -1,0 +1,21 @@
+LOAD DATA
+INFILE 'K:\catalog\ASIpartners\Data\ASIPartners.csv'
+APPEND
+INTO TABLE distpart_staging
+FIELDS TERMINATED BY ','  optionally enclosed by '"' trailing nullcols
+(
+DISTRIBUTORID constant 87
+,DISTRIBUTORSKU
+,MANUFACTURERPART
+,PARTTITLE
+,MANUFACTURERNAME
+,PARTGROUP
+,QUANTITYONHAND "trim(:QUANTITYONHAND)"
+,COST
+,PARTWEIGHT
+,UOM
+,WEIGHTUOM
+,PARTCATEGORY
+,ACTIVE            "decode(:ACTIVE,'DISCONTINUING','N','Y')"
+,UPC  "decode(:UPC,'NA','',:UPC)"
+)

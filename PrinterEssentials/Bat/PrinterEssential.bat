@@ -1,0 +1,1 @@
+sqlldr USERID=vscatalog/vscatalog@vscatlog CONTROL=K:\catalog\PrinterEssentials\Ctl\printeressential.ctl LOG=k:\catalog\PrinterEssentials\log\PrinterEssentials.log  ERRORS=10000 readsize=1000000 silent=feedback skip=1 direct = TRUE

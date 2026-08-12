@@ -1,0 +1,1 @@
+sqlplus vscatalog/vscatalog@vscatlog @K:\Etilize_Crawler\load_product_crawler.sql > K:\Etilize_Crawler\Logs_new\load_product_crawler.log

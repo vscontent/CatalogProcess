@@ -1,0 +1,1 @@
+cut -f 1-14,33-40 -d"	"  azrty.txt > azrty_final.txt

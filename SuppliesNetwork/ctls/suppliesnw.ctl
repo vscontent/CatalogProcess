@@ -1,0 +1,32 @@
+LOAD DATA
+INFILE 'K:\catalog\SuppliesNetwork\data\spplynw.txt' 
+APPEND
+INTO TABLE DISTPART_STAGING
+FIELDS TERMINATED BY ','  optionally enclosed by '"' trailing nullcols 
+(
+ DistributorID constant 94
+,REFERENCENUMBER1
+,MANUFACTURERPART
+,MSRP
+,COST
+,PARTDESCRIPTION1 char(2000)
+,PARTDESCRIPTION2 char(2000)
+,PARTTITLE
+,MANUFACTURERNAME
+,FILLER1
+,UOM
+,FILLER2
+,PARTWEIGHT
+,GROUPNAME
+,CATEGORYNAME
+,STOCKSTATUS "case when instr(upper(:STOCKSTATUS),'S')>0 THEN 'Y' ELSE 'N' END"
+,Quantity2
+,Quantity3
+,Quantity4
+,Quantity5
+,UPC
+,COUNTRYOFORIGIN
+,FILLER3
+,DISTRIBUTORSKU ":MANUFACTURERPART"
+,active constant 'Y'
+)

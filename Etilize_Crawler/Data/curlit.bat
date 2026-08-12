@@ -1,0 +1,1 @@
+curl -o %4 -L ftp://%1:%2@ftp.varconnect.com/content/%3

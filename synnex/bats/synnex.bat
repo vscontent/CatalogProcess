@@ -1,0 +1,2 @@
+sqlldr USERID=vscatalog/vscatalog@vscatlog CONTROL=k:\catalog\synnex\ctls\synnex.ctl bad=k:\catalog\synnex\log\synnex.bad LOG=k:\catalog\synnex\log\synnex.log skip=1 silent=feedback readsize=500000 direct = TRUE
+sqlplus vscatalog/vscatalog@vscatlog @K:\catalog\synnex\synnex_category.sql

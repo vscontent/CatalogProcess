@@ -1,0 +1,2 @@
+sqlldr USERID=vscatalog/vscatalog@vscatlog CONTROL=k:\catalog\azerty\ctls\az_part_new.ctl LOG=k:\catalog\azerty\log\new_az_part.log readsize=1000000 silent=feedback skip=1 errors=100000000 direct = TRUE
+rem sqlplus vscatalog/vscatalog@vscatlog @K:\catalog\Azerty\sql\Cat_update.sql

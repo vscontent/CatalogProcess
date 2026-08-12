@@ -1,0 +1,1 @@
+sqlldr USERID=mst2/mst2@vscatlog CONTROL=K:\catalog\ContentActivities\LoadingMfrFromEtilize\etmfr.ctl LOG=K:\catalog\ContentActivities\LoadingMfrFromEtilize\etmfr.log readsize=10000000 silent=feedback direct = TRUE

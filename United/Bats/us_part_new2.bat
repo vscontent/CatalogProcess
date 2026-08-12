@@ -1,0 +1,2 @@
+sqlldr USERID=vscatalog/vscatalog@vscatlog CONTROL=K:\catalog\United\Ctls\us_part_new2.ctl LOG=K:\catalog\United\log\new_us_part2.log readsize=1000000 silent=feedback skip=1 errors=1000 direct= TRUE
+sqlplus vscatalog/vscatalog@vscatlog @K:\catalog\United\sql\insert.sql

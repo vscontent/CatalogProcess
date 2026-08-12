@@ -1,0 +1,1 @@
+sqlldr USERID=vscatalog/vscatalog@vscatlog_33 CONTROL=k:\catalog\ingram\ctls\im_partfull_delta.ctl LOG=k:\catalog\ingram\log\im_partfull_delta.log ERRORS=2000 readsize=1000000 silent=feedback direct = TRUE

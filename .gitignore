@@ -1,0 +1,23 @@
+# Ignore all files
+*
+
+# Allow folders
+!*/
+
+# Allow scripting files
+!*.bat
+!*.ctl
+!*.sql
+!*.sh
+!*.js
+
+# Allow Word documents
+!*.doc
+!*.docx
+
+# Allow Excel files
+!*.xls
+!*.xlsx
+
+# Keep this file
+!.gitignore

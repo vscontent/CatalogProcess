@@ -1,0 +1,124 @@
+/* ------------------------------------------------------------------------------------------ */
+/* STEP 1 Before loading all distributor data (load_all.bat) DROP all DIST DATA INDICES       */
+/* ------------------------------------------------------------------------------------------ */
+drop index im_partfull_grpcat;
+drop index im_partfull_i1;
+drop index IM_PARTFULL_VEND;
+drop index IM_VENDCODE;
+drop index IhgM ;
+drop index sx_part_i1;
+drop index sx_part_i2;
+drop index dgy_1 ;
+drop index pahrt_i7;
+drop index sx_pgart_temp;
+drop index sx_pgart_i2;
+drop index IhM ;
+drop index ingramca_sku1;
+drop index TECHCDATA_SKU1;
+drop index td_ccat_i1;
+drop index td_cgrp_i1;
+drop index td_cprice_man;
+drop index td_cprice_sku;
+REM drop index LKH;
+drop index td_cpricegrpcat;
+drop index cat_map_staging_i1;
+drop index cat_map_staging_i2;
+drop index cat_map_staging_i3;
+drop index cat_map_staging_i4;
+drop index cat_map_staging_i5;
+drop index cat_map_staging_i6;
+REM drop index manufacturteralias_i1;
+drop index MFRALIAS_MNAME;
+drop index partcategory_i1;
+drop index partgroup_i1;
+drop index vs_partgroup_i1;
+drop index vs_partcategory_i1;
+drop index im_partfull_ca_grpcat ;		
+drop index  im_partfull_ca_i1;	
+drop index im_partfull_ca_vend;
+drop index hkj;
+drop index ac_in_mfrpart ;
+drop index sx_delflag;
+drop index tdmfr_new;
+drop index tdmfr_alias;
+drop index tdgrp_new;
+drop index tdcat_new;
+drop index tdscat_new;
+drop index tdsku_new;
+drop index tdmfrpart_new;
+drop index BBPART_IND;
+drop index SX_PART_S11;
+drop index SX_PART_I2_11;
+drop index IHM_11;
+drop index BB_IND;
+drop index SP_IND;
+
+
+------DISTPART INDEX--------
+drop index distpart_i1;
+drop index distpart_i2;
+drop index distpart_i3;
+drop index distpart_i6;
+drop index distpart_i7;
+drop index distpart_i10;
+drop index DISTPART_i11;
+drop index distpart_usagetype1;
+drop index distpart_usagetype2;
+drop index distpart_usagetype3;
+drop index distpart_sku;
+
+----------PART INDEX----
+drop index IM;	
+drop index PART_I23;	
+DROP INDEX PART_I24;
+drop index part_i1;
+drop index part_i3;
+drop index part_i4;
+drop index part_i6;
+drop index part_i7;
+drop index part_i8;
+drop index part_i9;
+drop index part_i10;
+drop index part_i11;
+drop index part_i12;
+DROP INDEX PART_I21;
+DROP INDEX PART_I22;
+DROP INDEX part_i30;
+DROP INDEX TEMP;
+drop index techdata_sku1;
+DROP INDEX DELFLAg;
+DROP INDEX INTERSKU;
+DROP INDEX DIST_vendorname;
+DROP INDEX DISTPART_I12ss;
+drop index dh_part_i1;
+drop index dh_part_i2;
+drop index dh_part_i3;
+drop index ciscoind;
+drop index dsind;	
+drop index blueind;
+drop index arrind;  
+drop index avnetind;
+drop index comstorind;
+drop index c;
+drop index d;
+drop index inc_isproc;
+drop index ACCU_IND;
+drop index PART_MERISELSKU;
+drop index PRINTERIND;
+drop index SUPPNWIND;
+rem drop index tdmfr_new;
+rem drop index TDMFR_ALIAS;
+rem drop ndex TDGRP_NEW;
+rem drop index TDCAT_NEW;
+rem drop index TDSCAT_NEW;
+rem drop index TDSKU_NEW;
+rem drop index TDMFRPART_NEW;
+drop index TDDESC_NEW;
+drop index PROC_CODE;
+drop index BB_IND;
+drop index ARLI_IND_1;
+drop index ARBI_IND_1;
+
+
+
+quit;

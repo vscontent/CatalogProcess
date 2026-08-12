@@ -1,0 +1,1 @@
+sqlldr USERID=vscatalog/vscatalog@vscatlog CONTROL=K:\catalog\TechdataCanada\ctls\tdcafrom71.ctl LOG=K:\catalog\TechdataCanada\log\tdcafrom71.log  readsize=1000000 silent=feedback Errors=10000 direct=TRUE

@@ -1,0 +1,24 @@
+LOAD DATA 
+INFILE 'K:\catalog\synnex\data\synnex_final.txt' 
+truncate
+INTO TABLE SX_PART 
+FIELDS TERMINATED BY '~'
+TRAILING NULLCOLS
+(
+MANUFACTURERPART,
+SX_INTPARTNO,
+SYNNEXSKU,
+STATUS_CODE,
+PARTDESCRIPTION,
+MANUFACTURERNAME,
+SX_CATCODE,
+shipweight,
+UPC,
+UNSPSC_CODE,
+partlength,
+partwidth,
+partheight,
+gov_class
+)
+
+

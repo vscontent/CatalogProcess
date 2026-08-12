@@ -1,0 +1,1 @@
+sed -e "s/\r$/\r\n/" ingram_final.txt > tmp.txt && mv tmp.txt ingram_final.txt

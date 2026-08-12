@@ -1,0 +1,1 @@
+sqlldr USERID=vscatalog/vscatalog@vscatlog CONTROL=K:\Etilize_Crawler\Manufacturer_loading\et_mfr_new.ctl LOG=K:\Etilize_Crawler\Manufacturer_loading\et_mfr.log  ERRORS=99999 readsize=10000000 silent=feedback skip=1 direct=TRUE

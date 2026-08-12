@@ -1,0 +1,56 @@
+LOAD DATA
+INFILE 'products_flat.csv'
+APPEND
+
+INTO TABLE teledynamics_staging
+FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+TRAILING NULLCOLS
+(
+  seq              CHAR(10),
+  PART_NUMBER              CHAR(60),
+  SKU                      CHAR(100),
+  PRODUCT_NAME             CHAR(150),
+  PRODUCT_DESCRIPTION      CHAR(4000),
+  MANUFACTURER             CHAR(100),
+  BRAND_NAME               CHAR(100),
+  PRIMARY_CATEGORY         CHAR(100),
+  PRIMARY_SUB_CATEGORY     CHAR(100),
+  UPC                      CHAR(30),
+  UNIT_PRICE               CHAR(20),
+  STANDARD_PRICE           CHAR(20),
+  LAST_STANDARD_PRICE      CHAR(20),
+  MSRP                     CHAR(20),
+  MAP_PRICE                CHAR(20),
+  PRICE_CHANGE_DATE        CHAR(30) "TO_DATE(SUBSTR(NULLIF(:PRICE_CHANGE_DATE,''),1,19), 'YYYY-MM-DD\"T\"HH24:MI:SS')",
+  SHIPMENT_RECEIVED_DATE   CHAR(30) "TO_DATE(SUBSTR(NULLIF(:SHIPMENT_RECEIVED_DATE,''),1,19), 'YYYY-MM-DD\"T\"HH24:MI:SS')",
+  QUANTITY                 CHAR(15),
+  DISPLAY_STATUS           CHAR(30),
+  AVAILABLE_FOR_SALE       CHAR(1),
+  SPECIAL_ORDER            CHAR(1),
+  OPPORTUNITY_BUY          CHAR(1),
+  ENERGY_STAR_COMPLIANT    CHAR(1),
+  REQUIRE_CERTIFICATION    CHAR(1),
+  LEASABLE                 CHAR(1),
+  VIRTUAL_PRODUCT          CHAR(1),
+  CAN_EXPORT               CHAR(1),
+  CAN_PROVISION            CHAR(1),
+  IS_OVERSIZED             CHAR(1),
+  HEIGHT                   CHAR(20),
+  LENGTH_IN                CHAR(20),
+  WIDTH                    CHAR(20),
+  WEIGHT                   CHAR(20),
+  DIM_AIR_WEIGHT           CHAR(20),
+  DIM_GROUND_WEIGHT        CHAR(20),
+  MANUFACTURER_LOGO_URL    CHAR(300),
+  BRAND_LOGO_URL           CHAR(300),
+  PRIMARY_IMAGE_URL        CHAR(300),
+  RESOURCE_URL             CHAR(300),
+  IMAGE_URLS               CHAR(2000),
+  DOCUMENT_URLS            CHAR(2000),
+  FEATURES                 CHAR(2000),
+  ENVIRONMENTAL_FEATURES   CHAR(500),
+  OTHER_FEATURES           CHAR(1000),
+  CATEGORIES               CHAR(1000),
+  RELATED_PRODUCTS         CHAR(1000),
+  ACCESSORIES              CHAR(1000)
+)

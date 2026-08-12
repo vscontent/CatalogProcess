@@ -1,0 +1,28 @@
+LOAD DATA
+INFILE 'K:\catalog\PrinterEssentials\Data\printess.csv'				
+truncate
+INTO TABLE printeressential
+FIELDS TERMINATED BY ","  trailing nullcols
+(
+MANUFACTURERNAME  "trim(:MANUFACTURERNAME)",
+MFGPART,
+PRODUCTDESCRIPTION char(4000) "trim(:PRODUCTDESCRIPTION)",
+PRICE,
+MSRP,
+QTY,
+WEIGHT,
+PRODUCTCATEGORY,
+PARTGROUP,
+PARTCATEGORY,
+PARTSUBCATEGORY
+)   
+  
+     
+
+     
+
+
+  
+ 
+
+ 

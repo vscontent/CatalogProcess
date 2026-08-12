@@ -1,0 +1,1 @@
+head -1 compaqd.txt | awk -F\	'{print NF;}'

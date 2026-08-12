@@ -1,0 +1,1 @@
+find . -name 'aaru.csv' | xargs cp --parents -t F:/sheshank

@@ -1,0 +1,1 @@
+sqlldr USERID=vscatalog/vscatalog@vscatlog CONTROL=K:\catalog\IngramMicroCloud\ctls\ingamcloud.ctl LOG=K:\catalog\IngramMicroCloud\log\ingramcloud.log readsize=2000000 silent=feedback errors=100000000 direct = TRUE
